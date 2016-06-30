@@ -10,7 +10,7 @@
 * 修改用户个人资料  
 `PUT     /users/{user-id}`  
 * 修改密码  
-`PUT     /users/{user-id}?type=password`  
+`PUT     /users/{user-id}/password`  
 * 获取群列表  
 `GET     /groups?orderidx&pagesize`  
 * 获取群简介  
