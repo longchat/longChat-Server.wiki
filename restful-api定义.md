@@ -2,9 +2,9 @@
 * 用户注册  
 `POST    /users`  
 * 用户登录  
-`POST    /users/login`  
+`POST    /login`  
 * 用户登出  
-`DELETE    /users/login`   
+`POST    /logout`   
 * 获取用户个人信息  
 `GET     /users/{user-id}`  
 * 修改用户个人资料  
