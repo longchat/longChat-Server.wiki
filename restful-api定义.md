@@ -12,14 +12,14 @@
 * 修改密码  
 `PUT     /users/{user-id}/password`  
 * 获取群列表  
-`GET     /groups?orderidx&pagesize`  
+`GET     /groups?orderidx&limit`  
 * 获取群简介  
 `GET     /groups/{group-id}`  
 * 获取群成员列表  
-`GET     /groups/{group-id}/members?orderidx&pagesize`  
+`GET     /groups/{group-id}/members?orderidx&limit`  
 * 获取最近联系人  
-`GET     /contacts?orderidx&pagesize`  
+`GET     /contacts?orderidx&limit`  
 
 ##websocket长链接部分  
 * 获取消息(type=0是离线未读消息，type=1是历史已读消息)  
-`GET      /messages?type&orderidx&pagesize`
+`GET      /messages?type&orderidx&limit`
